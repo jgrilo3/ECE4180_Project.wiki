@@ -28,6 +28,15 @@ picture junction?
 ### Bluetooth
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
 
+### Dual H-Bridge Driver
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
+
+### Lidar
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
+
+
+
+
 ###### Train Improvements 
 - Individual battery holders (currently glued)
 - screwing train bottom 
