@@ -3,10 +3,10 @@
 </div>
 
 ## Mechanical Design Section
-######Design and Assembly
+###### Design and Assembly
 Talk about train design, say where are files n the github 
 
-2 parts of train : train with electronic, cart with motors 
+2 parts of train: train with electronic, cart with motors 
 Assemble with glue, 2 switch on side for on off
 cute picture of train here 
 
@@ -16,7 +16,7 @@ cute pictures
 How put them together (here glue but screws and nuts wold be perfect)
 picture junction ?
 
-######Train Improvements 
+###### Train Improvements 
 - Individual battery holders (currently glued)
 - screwing train bottom 
 - screw bottom wheel 
