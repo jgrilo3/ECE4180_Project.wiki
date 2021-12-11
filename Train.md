@@ -21,7 +21,12 @@ cute picture of train here
 Now mention beer cart, how to assemble (super glue baby)
 cute pictures 
 How put them together (here glue but screws and nuts wold be perfect)
-picture junction ?
+picture junction?
+
+## Wiring
+
+### Bluetooth
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
 
 ###### Train Improvements 
 - Individual battery holders (currently glued)
