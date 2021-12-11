@@ -1,0 +1,1 @@
+For the individual parts of the project check the other wikipages!
