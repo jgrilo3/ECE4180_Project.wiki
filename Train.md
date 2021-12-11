@@ -25,15 +25,20 @@ picture junction?
 
 ## Wiring
 
+## <div align="center">
 ### Bluetooth
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
+</div>
 
+<div align="center">
 ### Dual H-Bridge Driver
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500"> 
+</div>
 
+<div align="center">
 ### Lidar
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">
-
+</div>
 
 
 
