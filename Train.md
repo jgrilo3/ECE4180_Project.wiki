@@ -43,7 +43,7 @@ picture junction?
 
 
 
-###### Train Improvements 
+## Train Improvements 
 - Individual battery holders (currently glued)
 - screwing train bottom 
 - screw bottom wheel 
