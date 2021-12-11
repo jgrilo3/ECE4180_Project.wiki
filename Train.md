@@ -2,6 +2,9 @@
   Welcome To the Train section of the Thomas the Drank Engine Project!
 </div>
 
+## Description
+The train portion of Thomas the Drank Engine provides a means of transportation from the drink dispenser to the person who ordered it. The train uses mbed RTOS to control the Bluetooth driving via the Adafruit Bluetooth app's control pad and the forward crash prevention. To control movement the mbed contains 2 battery packs, a dual H-bridge, two dc motors, and a Bluetooth module. The forward crash prevention consists of the lidar thread to prevent movement forward when the train approaches something, but allows the user to move in other directions. 
+
 ## Mechanical Design Section
 ###### Design and Assembly
 Talk about train design, say where are files n the github 
