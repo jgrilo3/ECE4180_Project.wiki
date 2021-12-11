@@ -10,6 +10,6 @@ Created by: John Grilo, Marine Maisonneuve, Jason Fan, Hongyu Guo
 </p>
 
 <div align="center">
-In this Github Wiki, you will find the information you need to create a Bluetooth-controlled train and dispenser capable of delivering drinks to you from wherever you are.
+In this Github Wiki, you will find the information you need to create a Bluetooth-controlled train and dispenser capable of delivering drinks to you from wherever you are. Marine just edited this
 </div>
 
