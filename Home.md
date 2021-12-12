@@ -2,9 +2,8 @@
 # <div align="center">Welcome to the Thomas the Drank Engine Github Wiki!</div>
 
 <div align="center">
-
 Created by: John Grilo, Marine Maisonneuve, Jason Fan, Hongyu Guo  
-
+</div>
 
 <div align="center" >
   <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Thomas_Tank_Engine_1.JPG" />
