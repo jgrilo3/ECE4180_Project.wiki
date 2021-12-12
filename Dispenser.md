@@ -2,7 +2,7 @@
 ## <div align="center">
 Welcome To The Dispenser Section Of The Thomas The Drank Engine Project!
 
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/Dispenser_pic.png" width="600" />
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/Dispenser_pic.png" width="500" />
 </div>
 
 
