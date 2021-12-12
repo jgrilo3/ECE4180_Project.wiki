@@ -56,8 +56,9 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 </div>
 
 
-## Code
-#include "mbed.h"
+## Code  
+
+    #include "mbed.h"
 #include "Motor.h"
 #include "rtos.h"
 #include "XNucleo53L0A1.h"
@@ -68,12 +69,9 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 #include <vector>
 #include <utility>
  
- 
 using namespace std;
-
 vector<action> previousMoves;
 
- 
  //lidar pins
 Serial pc(USBTX,USBRX);
 DigitalOut shdn(p26);
@@ -90,7 +88,6 @@ double rightSpeed = 0;
 
 //return home feature
 bool returnHome = false;
-
 
 static XNucleo53L0A1 *board=NULL;
 
