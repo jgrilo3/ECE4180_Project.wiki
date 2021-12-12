@@ -59,7 +59,7 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 ## Code  
 All code for the train can be found in the repository, simply import this project to the [Mbed Online Compiler](https://os.mbed.com/accounts/login/). The easiest approach is downloading the zip file that contains all the libraries and driver code necessary to run the project.
 
-main.cpp (driver code for train) 
+_main.cpp_ (driver code for train) 
 ```c++
 #include "mbed.h"
 #include "Motor.h"
