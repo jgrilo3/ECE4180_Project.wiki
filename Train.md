@@ -38,21 +38,21 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 ### Bluetooth
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTablePNG" width="500" height="200">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTable.PNG" width="500" height="200">
 </div>
 
 
 ### Dual H-Bridge Driver
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/MotorDriver.PNG" width="750" height="500">  
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/MotorDriverTablePNG" width="550" height="270">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/MotorDriverTable.PNG" width="550" height="270">
 </div>
 
 
 ### Lidar
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Lidar.PNG" width="750" height="500">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/LidarTablePNG" width="650" height="200">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/LidarTable.PNG" width="650" height="200">
 </div>
 
 
