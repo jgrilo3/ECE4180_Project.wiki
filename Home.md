@@ -18,5 +18,5 @@ Have you ever been in a situation where you are lazy? Of course you have! Well, 
 
 ## Demo & Presentation
 
-Demonstration: https://youtu.be/jQimgIG084A
-Presntation: https://docs.google.com/presentation/d/15m0ZtNuc3ELQruj_xRFXraxghEx-BMVh/edit?usp=sharing&ouid=116750341303539904058&rtpof=true&sd=true
+Demonstration: https://youtu.be/jQimgIG084A  
+Presentation: https://docs.google.com/presentation/d/15m0ZtNuc3ELQruj_xRFXraxghEx-BMVh/edit?usp=sharing&ouid=116750341303539904058&rtpof=true&sd=true
