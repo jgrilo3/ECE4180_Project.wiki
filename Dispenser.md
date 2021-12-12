@@ -1,15 +1,14 @@
-# Here is Template to follow
 
 ## <div align="center">
-Welcome To The Train Section Of The Thomas The Drank Engine Project!
+Welcome To The Dispenser Section Of The Thomas The Drank Engine Project!
 
-![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Train.png)
+![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/Dispenser_pic.png){height=1000}
 </div>
 
 
 
 ## Description
-The train portion of Thomas the Drank Engine provides a means of transportation from the drink dispenser to the person who ordered it. The train uses Mbed RTOS to control the Bluetooth driving (Adafruit Bluetooth app) and the forward crash prevention. To control movement the Mbed contains 2 battery packs, a dual H-bridge, two dc motors, and a Bluetooth module. The forward crash prevention consists of the lidar thread to prevent movement forward when the train approaches something but allows the user to move in other directions. With both systems running, the train is capable of transporting multiple drinks in a timely manner.
+This is a drink dispenser designed to hold multiple drinks with two selections and drop one when the train is close enough with a pending order. The dispenser is composed of an mbed, a Bluetooth LE module, an LCD, Sonar, and 2 solenoids with their driving MOSFETs.
 
 ## Mechanical Design
 ###### Design and Assembly
