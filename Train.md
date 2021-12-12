@@ -60,10 +60,11 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 ## Train Improvements 
 - Individual battery holders (currently glued)
 - screwing train bottom 
-- screw bottom wheel 
-- assemble cart with a stronger connection for the train (screws again?)
-- motor holes so motors are perfectly aligned
-- less infill on cart/ better motors as slight heavy 
+- screw bottom wheel (currently glued) 
+- connect cart with a stronger hitch connection (currently glued)
+- motor holes so motors are perfectly aligned (allows for go home feature to return cart to start point)
+- less infill on train/cart for less weight
+- stronger motors to move large drink load
 
 
 
