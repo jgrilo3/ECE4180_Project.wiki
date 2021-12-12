@@ -7,7 +7,7 @@ Welcome To The Train Section Of The Thomas The Drank Engine Project!
 
 
 ## Description
-The train portion of Thomas the Drank Engine provides a means of transportation from the drink dispenser to the person who ordered it. The train uses mbed RTOS to control the Bluetooth driving (Adafruit Bluetooth app) and the forward crash prevention. To control movement the mbed contains 2 battery packs, a dual H-bridge, two dc motors, and a Bluetooth module. The forward crash prevention consists of the lidar thread to prevent movement forward when the train approaches something but allows the user to move in other directions. With both systems running, the train is capable of transporting multiple drinks in a timely manner.
+The train portion of Thomas the Drank Engine provides a means of transportation from the drink dispenser to the person who ordered it. The train uses Mbed RTOS to control the Bluetooth driving (Adafruit Bluetooth app) and the forward crash prevention. To control movement the Mbed contains 2 battery packs, a dual H-bridge, two dc motors, and a Bluetooth module. The forward crash prevention consists of the lidar thread to prevent movement forward when the train approaches something but allows the user to move in other directions. With both systems running, the train is capable of transporting multiple drinks in a timely manner.
 
 ## Mechanical Design
 ###### Design and Assembly
@@ -33,6 +33,8 @@ For components we used the following, however you can use any you see fit:
 * [AA Battery Holder x2](https://www.amazon.com/LAMPVPATH-Battery-Holder-Leads-Wires/dp/B07T7MTRZX/ref=asc_df_B07T7MTRZX/?tag=hyprod-20&linkCode=df0&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659&psc=1&tag=&ref=&adgrpid=77282054623&hvpone=&hvptwo=&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659)
 
 ## Wiring
+The train was built using the three schematics/tables below. The Bluetooth system attaches to an Mbed serial RX/TX pins for Bluetooth driving, the lidar system attaches to an I2C interface for crash prevention, and the motor driver attaches to various PWM and digital pins from the Mbed for motor control. With each of the three subsystems, there are two battery packs they can be connected to. One battery pack powers the Bluetooth, lidar, and Mbed, while the other supplies power to the DC motors. You can add more battery packs, but it is recommended that you give the DC motors their own because they draw more current which could cause devices being powered by the same battery pack to receive insufficient power.
+
 ### Bluetooth
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
