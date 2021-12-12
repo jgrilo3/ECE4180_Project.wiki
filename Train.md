@@ -30,7 +30,7 @@ For components we used the following, however you can use any you see fit:
 * [mbed - LPC1768](https://www.sparkfun.com/products/9564)
 * [VL53L0X Lidar](https://www.adafruit.com/product/3317)
 * [DC Motor x2](https://www.adafruit.com/product/3777?gclid=Cj0KCQiA2NaNBhDvARIsAEw55hjCqCBeKw6UU3dyguNBwELdqmWm6wfVoEP2BE5cVQVWTcyWBTnuRPQaAlXVEALw_wcB)
-*[AA Battery Holder x2](https://www.amazon.com/LAMPVPATH-Battery-Holder-Leads-Wires/dp/B07T7MTRZX/ref=asc_df_B07T7MTRZX/?tag=hyprod-20&linkCode=df0&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659&psc=1&tag=&ref=&adgrpid=77282054623&hvpone=&hvptwo=&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659)
+* [AA Battery Holder x2](https://www.amazon.com/LAMPVPATH-Battery-Holder-Leads-Wires/dp/B07T7MTRZX/ref=asc_df_B07T7MTRZX/?tag=hyprod-20&linkCode=df0&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659&psc=1&tag=&ref=&adgrpid=77282054623&hvpone=&hvptwo=&hvadid=385184478202&hvpos=&hvnetw=g&hvrand=15782274252684929964&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9010937&hvtargid=pla-833432280659)
 
 ## Wiring
 ### Bluetooth
