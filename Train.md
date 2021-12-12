@@ -23,6 +23,9 @@ cute pictures
 How put them together (here glue but screws and nuts wold be perfect)
 picture junction?
 
+##Components
+
+
 ## Wiring
 ### Bluetooth
 <div align="center">
