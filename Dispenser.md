@@ -22,10 +22,7 @@ For components we used the following, however anything with similar specificatio
 * [uLCD-144-G2 GFX](https://www.sparkfun.com/products/11377)
 * [MOSFET boards](https://www.sparkfun.com/products/12959)
 * [HC-SR04 Ultrasonic Sonar Distance Sensor](https://www.adafruit.com/product/3942)
-* [mbed - LPC1768](https://www.sparkfun.com/products/9564)
-* [mbed - LPC1768](https://www.sparkfun.com/products/9564)
-* [mbed - LPC1768](https://www.sparkfun.com/products/9564)
-
+* [Solenoid - 36v](https://www.sparkfun.com/products/10391)
 
 ## Wiring
 The train was built using the three schematics/tables below. The Bluetooth system attaches to an Mbed serial RX/TX pins for Bluetooth driving, the lidar system attaches to an I2C interface for crash prevention, and the motor driver attaches to various PWM and digital pins from the Mbed for motor control. With each of the three subsystems, there are two battery packs to connect to. One battery pack powers the Bluetooth, lidar, and Mbed, while the other supplies power to the DC motors. You can add more battery packs, but it is recommended that you give the DC motors their own because they draw more current which could cause devices being powered by the same battery pack to receive insufficient power.
