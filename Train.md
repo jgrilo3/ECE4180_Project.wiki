@@ -1,6 +1,6 @@
 <div align="center">
 
-## Welcome To The Train Section Of The Thomas The Drank Engine Project!
+## Welcome to the Train Section of Thomas the Drank Engine!
 
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Train.png)
 </div>
