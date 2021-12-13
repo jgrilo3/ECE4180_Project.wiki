@@ -38,7 +38,9 @@ It is important to note that the locomotive and wagon are connected with no degr
 The wagon's main purpose is to hold the drinks that are distributed by the dispenser. The wagon can hold up to 3 drinks.
 
 <div align="center"> 
+
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/wagon_cad.PNG)
+
 </div>
 
 The wagon is 2 parts, left and right, glued together with superglue. On the bottom, a line helps with motor alignment. the wheels are on each side of the wagon. there is an attachment in the front of the wagon to attach with the train. 
