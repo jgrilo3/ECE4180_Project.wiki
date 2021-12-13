@@ -7,7 +7,7 @@ Created by: John Grilo, Marine Maisonneuve, Jason Fan, Hongyu Guo
 
 <div align="center" >
   <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Thomas_Tank_Engine_1.JPG" />
-  <blockquote class="imgur-embed-pub" lang="en" data-id="a/NUkd0we"  ><a href="//imgur.com/a/NUkd0we">Train</a></blockquote><script async src="//s.imgur.com/min/embed.js" charset="utf-8"></script>
+  <img src="https://imgur.com/tJl9MPY" />
 </div>
 
 ## Overview
