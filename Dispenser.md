@@ -29,6 +29,7 @@ The dispenser was designed based on the schematics and tables below. The Bluetoo
 
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/4180%20block%20diagram.png" height="500">
 </div>
+
 ### Bluetooth
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
