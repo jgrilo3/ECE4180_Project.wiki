@@ -10,7 +10,7 @@ Created by: John Grilo, Marine Maisonneuve, Jason Fan, Hongyu Guo
 </div>
 
 ## Overview
-In this Github Wiki, you will find the information you need to create a Bluetooth-controlled train and dispenser capable of delivering drinks to you from wherever you are. 
+In this Github Wiki, you will find the information you need to create a Bluetooth-controlled soda can dispenser and a train capable of delivering the soda cans from the dispenser to your location.
  
 
 ## Inspiration
