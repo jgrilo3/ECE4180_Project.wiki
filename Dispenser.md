@@ -4,11 +4,13 @@ This is a drink dispenser designed to hold multiple drinks with two selections a
 
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/Dispenser_pic.png" width="500"/>
 
+For a quick demo of its functionality, check out [this video](https://youtu.be/Lp5t8JdnjOs)!
+
 ## Mechanical Design: Design and Assembly
 
 The dispenser has 3 legs, cut with an angle, so that the dispenser is slightly tilted. It has currently 2 rows for a choice of 2 different drinks.The top is made to hold the electronics as well as the solenoid placement to hold the cans. 
 
-## <div align="center">
+<div align="center">
 
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/dispenser_cad.PNG)
 
