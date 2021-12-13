@@ -30,20 +30,19 @@ The train is composed of two main parts described below: The locomotive and the 
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/locomotive_cad.PNG)
 </div>
 
-The locomotive holds the electronics responsible to make the train work. The hole in the front of the locomotive is for the sonar. Inside the locomotive, there are holes to stack up the batteries (2x AA Battery holder shown below) and then a hole for the breadboard. On the bottom of the breadboard, we added a cart-wheel for ease of driving. On the sides of the locomotive, we added two switches, for each battery source. Finally in the back of the locomotive, we added 2 holes to link the locomotive with the wagon. The only electronics the locomotive does not have are the motors for wheels, both located on the wagon. It is important to note that the locomotive and wagon are connected with no degree of freedom on purpose as the wagon has the driving wheels for the train. 
+The locomotive holds the electronics responsible to make the train work. The hole in the front of the locomotive is for the sonar. Inside the locomotive, there are holes to stack up the batteries (2x AA Battery holder shown below) and a hole for the breadboard on the bottom. The batteries are stacked up on top of the breadboard. On the bottom of the breadboard, we added a cart-wheel for ease of driving. On the sides of the locomotive, we added two switches, for each battery source. Finally in the back of the locomotive, we added 2 holes to link the locomotive with the wagon. The only electronics the locomotive does not have are the motors for wheels, both located on the wagon.
+It is important to note that the locomotive and wagon are connected with no degree of freedom on purpose as the wagon has the driving wheels for the train. 
 
 ###### Wagon
 
+The wagon's main purpose is to hold the drinks that are distributed by the dispenser. The wagon can hold up to 3 drinks.
 
-2 parts of train: train with electronic, cart with motors 
-Assemble with glue, 2 switch on side for on off
-cute picture of train here 
+<div align="center"> 
+![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/wagon_cad.PNG)
+</div>
 
+The wagon is 2 parts, left and right, glued together with superglue. On the bottom, a line helps with motor alignment. the wheels are on each side of the wagon. there is an attachment in the front of the wagon to attach with the train. 
 
-Now mention beer cart, how to assemble (super glue baby)
-cute pictures 
-How put them together (here glue but screws and nuts wold be perfect)
-picture junction?
 
 ## Components
 For components we used the following, however you can use any you see fit:
@@ -367,7 +366,7 @@ int main() {
 - screwing train bottom 
 - screw bottom wheel (currently glued) 
 - connect cart with a stronger hitch connection (currently glued)
-- motor holes so motors are perfectly aligned (allows for go home feature to return cart to start point)
+- motor holes so motors are perfectly aligned (allows for go home feature to return the cart to start point)
 - less infill on train/cart for less weight
 - stronger motors to move large drink load
 
