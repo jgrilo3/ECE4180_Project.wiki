@@ -7,14 +7,18 @@ Welcome To The Dispenser Section Of The Thomas The Drank Engine Project!
 ## Description
 This is a drink dispenser designed to hold multiple drinks with two selections and drop one when the train is close enough with a pending order. The dispenser is composed of an mbed, a Bluetooth LE module, an LCD, Sonar, and 2 solenoids with their driving MOSFETs.
 
-## Mechanical Design
-## Design and Assembly
+## Mechanical Design: Design and Assembly
 
-Talk about dispenser design
+The dispenser has 3 legs, cut with an angle, so that the dispenser is slightly tilted. It has currently 2 rows for a choice of 2 different drinks.The top is made to hold the electronics as well as the solenoid placement to hold the cans. 
 
-The dispenser was made with wood that was lasercut to our specifications and glued together.
+## <div align="center">
 
+![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/dispenser_cad.PNG)
 
+</div>
+
+The dispenser was built by hand following the drawings t=of the dispenser CAD. Small changes to note: we changed the tilt of the dispenser slope as 45 degrees was too strong. The tilt is now 15 degrees. the dispenser was assembled by using wood glue. The electronics were glued using hot glue. The solenoids were tapped down to the correct height. The sonar is placed on the bottom of the dispenser, on the back leg of the dispenser. 
+ 
 ## Components
 For components we used the following, however anything with similar specifications should work:
 * [Adafruit Bluefruit LE UART Friend](https://learn.adafruit.com/introducing-the-adafruit-bluefruit-le-uart-friend)
@@ -213,11 +217,14 @@ int main() {
 ```
 
 
-## Train Improvements 
+## Dispenser Improvements 
 - Adding more rows or stacking rows for a larger selection of drinks
 - Extending each row vertically to allow for more of a single drink 
 - Improved stand (currently using breadboards to support the front legs)
 - Stronger/better dropping mechanism (the current solenoids are a little finicky)
+- better attachments for solenoids (currently taped down)
+- make laser cuttable files to allow for better precision in the construction of the device
+- fix weight issue on the back leg (It needs more weight)
 
 
 
