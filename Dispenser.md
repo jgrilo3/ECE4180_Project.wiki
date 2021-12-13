@@ -214,7 +214,7 @@ int main() {
 ```
 
 
-## Dispenser Improvements 
+## Future Improvements 
 - Adding more rows or stacking rows for a larger selection of drinks
 - Extending each row vertically to allow for more of a single drink 
 - Improved stand (currently using breadboards to support the front legs)
