@@ -8,7 +8,6 @@ Created by: John Grilo, Marine Maisonneuve, Jason Fan, Hongyu Guo
 <div align="center" >
   <img src="https://upload.wikimedia.org/wikipedia/en/d/dc/Thomas_Tank_Engine_1.JPG" />
   <img src="https://i.imgur.com/tJl9MPY.png"
-   width="290"
    height="225" />
   <img src="https://i.imgur.com/rHgMQE5.png"
    height="225" />
