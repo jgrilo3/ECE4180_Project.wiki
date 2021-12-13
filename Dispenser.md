@@ -14,7 +14,7 @@ The dispenser has 3 legs, cut with an angle, so that the dispenser is slightly t
 
 </div>
 
-The dispenser was built by hand following the drawings t=of the dispenser CAD. Small changes to note: we changed the tilt of the dispenser slope as 45 degrees was too strong. The tilt is now 15 degrees. the dispenser was assembled by using wood glue. The electronics were glued using hot glue. The solenoids were tapped down to the correct height. The sonar is placed on the bottom of the dispenser, on the back leg of the dispenser. 
+The dispenser was built by hand following the drawings of the CAD model. Small changes to note: we changed the tilt of the dispenser slope as 45 degrees was too strong. The tilt is now 15 degrees. The dispenser was assembled by using wood glue and the electronics were attached using hot glue. The solenoids were taped down to the correct height and the sonar module was placed on the bottom back leg of the dispenser. 
  
 ## Components
 For components we used the following, however anything with similar specifications should work:
