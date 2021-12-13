@@ -25,18 +25,25 @@ For components we used the following, however anything with similar specificatio
 * [Solenoid - 36v](https://www.sparkfun.com/products/10391)
 
 ## Wiring
-The train was built using the three schematics/tables below. The Bluetooth system attaches to an Mbed serial RX/TX pins for Bluetooth driving, the lidar system attaches to an I2C interface for crash prevention, and the motor driver attaches to various PWM and digital pins from the Mbed for motor control. With each of the three subsystems, there are two battery packs to connect to. One battery pack powers the Bluetooth, lidar, and Mbed, while the other supplies power to the DC motors. You can add more battery packs, but it is recommended that you give the DC motors their own because they draw more current which could cause devices being powered by the same battery pack to receive insufficient power.
+The dispenser was designed based on the schematics and tables below. The Bluetooth and LCD modules attache to a Mbed serial RX/TX pins and the sonar system uses trigger and echo signals for train detection. With each of the three subsystems, there are two battery packs to connect to. 
 
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/4180%20block%20diagram.png" height="500">
+</div>
 ### Bluetooth
 <div align="center">
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTable.PNG" width="500" height="200">
 </div>
 
+### Sonar
+<div align="center">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500"> 
+</div>
+
 ## Code  
 All code for the dispenser can be found in the repository, and can be imported to the [Mbed Online Compiler](https://os.mbed.com/accounts/login/). The easiest approach is downloading the zip file that contains all the libraries and driver code necessary to run the project.
 
-_main.cpp_ (driver code for train) 
+_main.cpp_ (driver code for dispenser) 
 ```c++
 #include "mbed.h"
 #include "uLCD_4DGL.h"
