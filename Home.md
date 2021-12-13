@@ -20,7 +20,7 @@ In this Github Wiki, you will find the information you need to create a Bluetoot
  
 
 ## Inspiration
-Have you ever been in a situation where you were lazy and didn't want to get up to grab a drink? Of course you have! Well, do we have a product for you: an all-in-one soda delivery system! It's simple to build and easy to use, making your nightly couch potato dreams a reality. Simply turn on the devices--before sitting down of course--whip out your phone, and drive your soda to you. Now you too can rest comfortably knowing that the taxing 5-second walk to the kitchen is a thing of the past.
+Have you ever been in a situation where you were lazy and didn't want to get up to grab a drink? Of course you have! Well, do we have a product for you: an all-in-one soda delivery system! It's simple to build and easy to use, making your nightly couch potato dreams a reality. Simply turn on the devices—before sitting down of course—whip out your phone, and drive your soda to you. Now you too can rest comfortably knowing that the taxing 5-second walk to the kitchen is a thing of the past.
 
 ## Demo & Presentation
 -[Demonstration](https://youtu.be/jQimgIG084A)  
