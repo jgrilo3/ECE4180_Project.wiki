@@ -8,7 +8,7 @@ Welcome To The Dispenser Section Of The Thomas The Drank Engine Project!
 This is a drink dispenser designed to hold multiple drinks with two selections and drop one when the train is close enough with a pending order. The dispenser is composed of an mbed, a Bluetooth LE module, an LCD, Sonar, and 2 solenoids with their driving MOSFETs.
 
 ## Mechanical Design
-##### Design and Assembly
+### Design and Assembly
 
 Talk about dispenser design
 
