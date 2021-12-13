@@ -10,7 +10,7 @@
 ## Description
 The train portion of Thomas the Drank Engine provides a means of transportation from the drink dispenser to the person who ordered it. The train uses Mbed RTOS to control the Bluetooth driving (Adafruit Bluetooth app) and the forward crash prevention. To control movement the Mbed contains 2 battery packs, a dual H-bridge, two dc motors, and a Bluetooth module. The forward crash prevention consists of the lidar thread to prevent movement forward when the train approaches something but allows the user to move in other directions. With both systems running, the train is capable of transporting multiple drinks in a timely manner.
 
-## <div align="center">
+<div align="center">
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/4180%20Train%20Block%20Diagram.jpg)
 </div>
 
