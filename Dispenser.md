@@ -39,7 +39,7 @@ The dispenser was designed based on the schematics and tables below. The Bluetoo
 
 ### Sonar
 <div align="center">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/sonar_table.png" height="200"> 
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/sonar_table.png" height="180"> 
 </div>
 
 ### LCD 
