@@ -32,14 +32,20 @@ The dispenser was designed based on the schematics and tables below. The Bluetoo
 
 ### Bluetooth
 <div align="center">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTable.PNG" width="500" height="200">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" height="500">  
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTable.PNG" height="200">
 </div>
 
 ### Sonar
 <div align="center">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500"> 
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/sonar_table.png" height="500"> 
 </div>
+
+### LCD 
+<div align="center">
+<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Dispenser/Media/lcdtable.png" height="500"> 
+</div>
+
 
 ## Code  
 All code for the dispenser can be found in the repository, and can be imported to the [Mbed Online Compiler](https://os.mbed.com/accounts/login/). The easiest approach is downloading the zip file that contains all the libraries and driver code necessary to run the project.
