@@ -15,12 +15,21 @@ The train portion of Thomas the Drank Engine provides a means of transportation 
 
 ## Mechanical Design : Design & Assembly
 The train mechanical files are in the train folder in the GitHub repository. The zip file has SolidWorks parts and the STL files. 
+
 <div align="center">
+
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/full_assembly_train_pict.png)
+
 The train is composed of two main parts described below: The locomotive and the wagon.
+</div>
+
 ###### Locomotive
+
 <div align="center">
+
 ![](https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/locomotive_cad.PNG)
+</div>
+
 The locomotive holds the electronics responsible to make the train work. The hole in the front of the locomotive is for the sonar. Inside the locomotive, there are holes to stack up the batteries (2x AA Battery holder shown below) and then a hole for the breadboard. On the bottom of the breadboard, we added a cart-wheel for ease of driving. On the sides of the locomotive, we added two switches, for each battery source. Finally in the back of the locomotive, we added 2 holes to link the locomotive with the wagon. The only electronics the locomotive does not have are the motors for wheels, both located on the wagon. It is important to note that the locomotive and wagon are connected with no degree of freedom on purpose as the wagon has the driving wheels for the train. 
 
 ###### Wagon
