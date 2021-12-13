@@ -8,7 +8,7 @@ Welcome To The Dispenser Section Of The Thomas The Drank Engine Project!
 This is a drink dispenser designed to hold multiple drinks with two selections and drop one when the train is close enough with a pending order. The dispenser is composed of an mbed, a Bluetooth LE module, an LCD, Sonar, and 2 solenoids with their driving MOSFETs.
 
 ## Mechanical Design
-### Design and Assembly
+## Design and Assembly
 
 Talk about dispenser design
 
@@ -32,21 +32,6 @@ The train was built using the three schematics/tables below. The Bluetooth syste
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Bluetooth.PNG" width="700" height="500">  
 <img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/BluetoothTable.PNG" width="500" height="200">
 </div>
-
-
-### Dual H-Bridge Driver
-<div align="center">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/MotorDriver.PNG" width="750" height="500">  
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/MotorDriverTable.PNG" width="550" height="270">
-</div>
-
-
-### Lidar
-<div align="center">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/Lidar.PNG" width="750" height="500">
-<img src="https://github.com/jgrilo3/ECE4180_Project/blob/ECE4180_Project/Train/Images/LidarTable.PNG" width="650" height="200">
-</div>
-
 
 ## Code  
 All code for the dispenser can be found in the repository, and can be imported to the [Mbed Online Compiler](https://os.mbed.com/accounts/login/). The easiest approach is downloading the zip file that contains all the libraries and driver code necessary to run the project.
